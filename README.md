@@ -91,6 +91,11 @@ workflow. The committed CSVs are canonical.
 The audio is **not** redistributed; notebooks download it at run time from the public
 CFPP2000 URL.
 
+## Licence
+
+Code (`notebooks/`): MIT, see `LICENSE`. Data (`data/`): CC BY-NC-SA 4.0, the
+licence of the CFPP2000 corpus they derive from, see `data/LICENSE`.
+
 ## AI-assistance disclosure
 
 Explanatory comments and markdown were drafted with
